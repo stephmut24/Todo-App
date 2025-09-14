@@ -1,0 +1,35 @@
+### GET / 
+GET http://localhost:5003
+
+### register a user POST/AUTH/Register
+POST http://localhost:5003/auth/register
+Content-Type: application/json
+
+
+{
+    "username": "jules@gmail.com",
+    "password": "12345677"
+}
+
+
+### Login a user
+POST http://localhost:5003/auth/login
+Content-Type: application/json
+
+
+{
+    "username": "jules@gmail.com",
+    "password": "12345677"
+}
+
+
+### Fetch all todos GET /TODOS (protected)
+
+POST http://localhost:5003/todos
+Content-Type: application/json
+Authorization: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwiaWF0IjoxNzU1MTc1MTUwLCJleHAiOjE3NTUyNjE1NTB9.165O9LHTOdFP3o48PQ_iDDqoTbREdG0yav6f6ZH02JI
+
+{
+    "task": "Faire la vaisselle"
+
+}
